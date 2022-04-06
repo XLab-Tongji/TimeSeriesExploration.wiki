@@ -11,13 +11,13 @@
 1. 在今年的ICLR上寻找时序插值、因果推断相关的最新工作成果，发现近年来做插值的基本方法或网络模型包括：GNN网络（2021），GAN网络（2018，2019），基于Dynamic Time Warping（DTW）的变式（2016，2017）。此外还大概看了看关于因果推断在时间序列中的使用。
 链接：
 
-Multivariate Time Series Imputation with Generative Adversarial Networks (readpaper.com)
+    Multivariate Time Series Imputation with Generative Adversarial Networks (readpaper.com)
 
-E²GAN: End-to-End Generative Adversarial Network for Multivariate Time Series Imputation. (readpaper.com)
+    E²GAN: End-to-End Generative Adversarial Network for Multivariate Time Series Imputation. (readpaper.com)
 
-kNN ensembles with penalized DTW for multivariate time series imputation (readpaper.com)
+    kNN ensembles with penalized DTW for multivariate time series imputation (readpaper.com)
 
-Causal discovery from conditionally stationary time-series (readpaper.com)
+    Causal discovery from conditionally stationary time-series (readpaper.com)
 
 2. 简单根据github给出的torch lightning模板进行初步的框架学习
 
