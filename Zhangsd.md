@@ -33,21 +33,25 @@ Causal discovery from conditionally stationary time-series (readpaper.com)
 
 Spatio-temporal Encoder
 
-·Message-passing gates
 
+·Message-passing gates
+![](images/gates.png)
 
 ·Spatio-temporal recurrent cell
-
+![](images/RNNcell.png)
 
 Spatial Decoder
-
+![](images/spatialdecoder.png)
 
 ## ·GAN模型
 
 用矩阵形式表示在不同时间T下采样获得的数据。表示如下：
+![](images/matrix.png)
 
 基本是使用GAN网络根据数据集来训练获得基本的数据分布方式。
 使用训练好的GAN结合当前输入序列进行插值。（具体实现没有细看）
+![](images/GAN.png)
+![](images/cell.png)
 
 
 
